@@ -22,7 +22,7 @@
   <a href="https://esteban-jaime.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/PORTAFOLIO_WEB-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/esteban-jaime-7aa425405/" target="_blank">
+  <a href="https://www.linkedin.com/in/esteban-jaime23" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:e2jaime@gmail.com">
